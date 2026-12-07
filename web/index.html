@@ -34,6 +34,22 @@ main{padding:10px;max-width:1700px;margin:auto}.toolbar{display:grid;grid-templa
 <div class="transport" style="margin-top:8px"><button class="go" data-action="go">GO</button><button data-action="back">BACK</button><button data-action="pause">PAUSE</button><button data-action="resume">RESUME</button><button class="stop" data-action="stop">STOP</button><button data-action="fader">FADER 100%</button></div>
 </div></section>
 </div>
+<section class="panel" style="margin:0 0 9px">
+<div class="panel-head">ATMOSPHERE / AUDIENCE LIGHTING <span id="atmoStatus" class="small">DISCONNECTED</span></div>
+<div class="panel-body">
+<div class="row">
+<div style="flex:2;min-width:220px"><div class="small">ATMOSPHERE SERVER</div><input id="atmoUrl" value="" placeholder="http://atmosphere-pc:3000" style="width:100%;background:#101318;border:1px solid #424955;border-radius:4px;padding:8px;color:inherit"></div>
+<div style="flex:1;min-width:130px"><div class="small">STAFF PIN</div><input id="atmoPin" type="password" inputmode="numeric" autocomplete="off" placeholder="Admin PIN" style="width:100%;background:#101318;border:1px solid #424955;border-radius:4px;padding:8px;color:inherit"></div>
+<button id="atmoConnect">CONNECT ATMOSPHERE</button>
+</div>
+<div class="row" style="margin-top:9px">
+<label class="small" for="atmoColor">AUDIENCE COLOUR</label><input id="atmoColor" type="color" value="#ff9f43" style="width:48px;height:34px;background:transparent;border:0">
+<label class="small" for="atmoBrightness">BRIGHTNESS</label><input id="atmoBrightness" type="range" min="0" max="255" value="180" style="flex:1;min-width:100px"><strong id="atmoBrightnessValue">180</strong>
+<select id="atmoEffect" style="background:#101318;border:1px solid #424955;border-radius:4px;padding:8px;color:inherit"><option value="1">Solid</option><option value="2">Slow pulse</option><option value="3">Gentle fade</option></select>
+<button id="atmoApply" class="go">SEND TO ATMOSPHERE</button><button id="atmoBlackout" class="stop">AUDIENCE BLACKOUT</button>
+</div>
+<p class="small">This controls the Atmosphere audience display. OpenCue remains the stage-fixture / DMX control connection above.</p>
+</div></section>
 <div class="desk">
 <div class="leftcol">
 <section class="panel"><div class="panel-head">FIXTURE SELECTION <span id="selectedCount">0 SELECTED</span></div><div class="section">
@@ -65,7 +81,7 @@ main{padding:10px;max-width:1700px;margin:auto}.toolbar{display:grid;grid-templa
 <section class="panel"><div class="panel-head">CONSOLE FEEDBACK / API LOG</div><div class="section"><div id="log" class="log">Controller ready. Connect to OpenCue on your local network.</div></div></section>
 </div>
 </div>
-<div class="bottom">NEIGHBOURHOOD CHURCH · LOCAL LAN CONTROL · KEEP API TOKENS PRIVATE</div>
+<script src="atmosphere.js"></script>\n<div class="bottom">NEIGHBOURHOOD CHURCH · LOCAL LAN CONTROL · KEEP API TOKENS PRIVATE</div>
 </main>
 <script>
 (()=>{
