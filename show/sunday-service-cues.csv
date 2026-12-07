@@ -1,0 +1,15 @@
+sequence,cue_name,group_or_scope,look_or_action,notes
+1,Pre-Service,All fixtures,Low warm stage ambience,Set conservative levels before doors
+2,Welcome,Stage wash,Warm white,Keep presenters clearly lit
+3,Worship Warm,All fixtures,Warm white wash,Start worship look
+4,Worship Blue,UB9H bars and PARs,Blue and cool tones,Use calibrated fixture colour values
+5,Worship Build,All fixtures,Gradual intensity increase,Smooth fade; no rapid flashing
+6,Worship Peak,All fixtures,Full worship look,Keep audience sightlines comfortable
+7,Worship Soft,Stage wash,Soft warm or cool white,Reduce movement and intensity
+8,Prayer,Stage wash,Low warm white,Static calm look
+9,Sermon,Stage wash,Neutral white front light,Prioritize speaker visibility
+10,Announcements,Stage wash,Neutral white,Consistent presenter look
+11,Offering,Stage wash,Warm ambience,Low movement
+12,Closing,All fixtures,Worship close look,Fade to room look
+13,Post-Service,All fixtures,Low warm ambience,Safe house lighting
+14,Blackout,All fixtures,Blackout,Use only when appropriate and keep house safety lighting independent
