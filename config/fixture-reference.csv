@@ -1,0 +1,25 @@
+fixture_type,mode,channel,parameter,notes
+CO-Z Stage PAR,7ch,1,Dimmer,Confirm against actual fixture manual
+CO-Z Stage PAR,7ch,2,Red,Confirm against actual fixture manual
+CO-Z Stage PAR,7ch,3,Green,Confirm against actual fixture manual
+CO-Z Stage PAR,7ch,4,Blue,Confirm against actual fixture manual
+CO-Z Stage PAR,7ch,5,Shutter/Strobe,Use carefully; avoid rapid strobe
+CO-Z Stage PAR,7ch,6,Macro Control,Confirm macro values before use
+CO-Z Stage PAR,7ch,7,Speed,Confirm speed behavior before use
+Tomshine Moving Head,16ch,1,Pan coarse,Verify exact model
+Tomshine Moving Head,16ch,2,Tilt coarse,Verify exact model
+Tomshine Moving Head,16ch,3,Movement speed,Verify exact model
+Tomshine Moving Head,16ch,4,Dimmer,Verify exact model
+Tomshine Moving Head,16ch,5,Unknown,Do not assign until manual confirms
+Tomshine Moving Head,16ch,6,Red,Verify exact model
+Tomshine Moving Head,16ch,7,Green,Verify exact model
+Tomshine Moving Head,16ch,8,Blue,Verify exact model
+Tomshine Moving Head,16ch,9,Cool white,Verify exact model
+Tomshine Moving Head,16ch,10,Amber,Verify exact model
+Tomshine Moving Head,16ch,11,UV,Verify exact model
+Tomshine Moving Head,16ch,12,Unknown,Do not assign until manual confirms
+Tomshine Moving Head,16ch,13,Unknown,Do not assign until manual confirms
+Tomshine Moving Head,16ch,14,Unknown,Do not assign until manual confirms
+Tomshine Moving Head,16ch,15,Unknown,Do not assign until manual confirms
+Tomshine Moving Head,16ch,16,Unknown,Do not assign until manual confirms
+ADJ UB9H,18ch,1-18,Unverified,Obtain exact channel chart for selected 18-channel personality before programming
