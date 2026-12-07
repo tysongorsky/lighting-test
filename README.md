@@ -37,4 +37,4 @@ The token is held only in page memory. It is not saved in local storage and must
 
 This repository contains a browser controller and reference/setup data. It is not an OpenCue native showfile, and the CSV patch is a human-readable reference rather than a guaranteed OpenCue import file. Patch fixtures in OpenCue and confirm the actual fixture personalities. The controller's fixture IDs and cue-list names must match the IDs/names returned by your OpenCue show.
 
-See [Setup](docs/SETUP.md), [API notes](docs/API.md), and [Safety](docs/SAFETY.md).
+See [Setup](docs/SETUP.md), [OpenCue API notes](docs/API.md), [Atmosphere integration](docs/ATMOSPHERE.md), and [Safety](docs/SAFETY.md).
