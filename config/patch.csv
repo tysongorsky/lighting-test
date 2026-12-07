@@ -1,0 +1,16 @@
+universe,fixture_number,fixture_name,mode,channels,start_address,end_address,notes
+1,1,ADJ UB9H Bar 1,18ch,18,1,18,Verify exact mode and channel map against fixture manual
+1,2,ADJ UB9H Bar 2,18ch,18,19,36,Verify exact mode and channel map against fixture manual
+1,3,ADJ UB9H Bar 3,18ch,18,37,54,Verify exact mode and channel map against fixture manual
+1,4,ADJ UB9H Bar 4,18ch,18,55,72,Verify exact mode and channel map against fixture manual
+1,5,ADJ UB9H Bar 5,18ch,18,73,90,Verify exact mode and channel map against fixture manual
+1,6,CO-Z Stage PAR 1,7ch,7,91,97,Confirm fixture mode
+1,7,CO-Z Stage PAR 2,7ch,7,98,104,Confirm fixture mode
+1,8,CO-Z Stage PAR 3,7ch,7,105,111,Confirm fixture mode
+1,9,CO-Z Stage PAR 4,7ch,7,112,118,Confirm fixture mode
+1,10,CO-Z Stage PAR 5,7ch,7,119,125,Confirm fixture mode
+1,11,CO-Z Stage PAR 6,7ch,7,126,132,Confirm fixture mode
+1,12,CO-Z Stage PAR 7,7ch,7,133,139,Confirm fixture mode
+1,13,CO-Z Stage PAR 8,7ch,7,140,146,Confirm fixture mode
+1,14,Tomshine Moving Head 1,16ch,16,147,162,Verify exact model and mode; unknown channels remain unassigned
+1,15,Tomshine Moving Head 2,16ch,16,163,178,Verify exact model and mode; unknown channels remain unassigned
